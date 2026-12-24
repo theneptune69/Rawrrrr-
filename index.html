@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f3f0e9">
+  <title>A Christmas Tribute for Parul Ma'am</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./style.css">
+  <script src="./script.js" defer></script>
+</head>
+<body>
+  <div class="ambient" aria-hidden="true"></div>
+  <div class="snow" aria-hidden="true"></div>
+  <div class="sleigh-overlay" aria-hidden="true"><div class="sleigh">✦ &nbsp; 🦌 🦌 🛷 🎅 &nbsp; ✦</div></div>
+
+  <main>
+    <section class="screen is-active" id="intro" aria-labelledby="intro-title">
+      <div class="intro-content">
+        <span class="eyebrow"><span class="eyebrow-line"></span> A LITTLE CHRISTMAS NOTE <span class="eyebrow-line"></span></span>
+        <div class="ornament" aria-hidden="true">✳</div>
+        <p class="intro-kicker">Christmas 2026</p>
+        <h1 id="intro-title">A season of warmth,<br><em>for Parul Ma'am.</em></h1>
+        <p class="intro-copy">Wishing you and your family a Christmas filled with quiet joy, good health, and beautiful moments together.</p>
+        <p class="intro-copy small-copy">Thank you for teaching us to approach problems with patience, curiosity, and a little more courage.</p>
+        <p class="signature">With respect,<br><strong>a homo sapiens</strong></p>
+        <button class="button primary" type="button" data-go="marks">Continue <span aria-hidden="true">↗</span></button>
+        <div class="intro-footer">MADE WITH GRATITUDE <span>✦</span> CHRISTMAS 2026</div>
+      </div>
+    </section>
+
+    <section class="screen" id="marks" aria-labelledby="marks-title" hidden>
+      <div class="card centered narrow">
+        <span class="step">A LITTLE QUESTION <span>01 / 04</span></span>
+        <div class="card-symbol" aria-hidden="true">✧</div>
+        <p class="overline">BEFORE WE BEGIN</p>
+        <h2 id="marks-title">A small Christmas<br><em>wish, perhaps?</em></h2>
+        <p>Ma'am, would you consider increasing our Mid-Term II marks?</p>
+        <p class="aside">Asked with hope, a smile, and the utmost respect.</p>
+        <div class="answer-area">
+          <button class="button primary yes-button" type="button" data-go="reflection">Yes, perhaps <span aria-hidden="true">♡</span></button>
+          <button class="button secondary no-button" type="button">No, sorry</button>
+        </div>
+        <p class="tiny-note">The “no” button seems a little shy.</p>
+        <button class="text-button" type="button" data-go="intro">← Back to the greeting</button>
+      </div>
+    </section>
+
+    <section class="screen" id="reflection" aria-labelledby="reflection-title" hidden>
+      <div class="card centered narrow">
+        <span class="step">AN HONEST THOUGHT <span>02 / 04</span></span>
+        <div class="card-symbol" aria-hidden="true">❋</div>
+        <p class="overline">ON A MORE SERIOUS NOTE</p>
+        <h2 id="reflection-title">The real gift is<br><em>what we learn.</em></h2>
+        <p>In all honesty, exam marks depend on our own preparation and effort. That responsibility is ours to carry.</p>
+        <p>Thank you for the time, dedication, and patience you bring to Programming for Problem Solving and C programming. Your guidance means more than a number on a page.</p>
+        <button class="button primary" type="button" data-go="gifts">Discover your gifts <span aria-hidden="true">→</span></button>
+        <button class="text-button block" type="button" data-go="marks">← Back</button>
+      </div>
+    </section>
+
+    <section class="screen" id="gifts" aria-labelledby="gifts-title" hidden>
+      <div class="page-shell">
+        <div class="page-top"><span class="brand">A CHRISTMAS NOTE <span>✦</span> 2026</span><button class="text-button" type="button" data-go="intro">Back to greeting ↗</button></div>
+        <div class="section-heading centered"><p class="overline">A LITTLE SOMETHING FOR YOU</p><h2 id="gifts-title">Two gifts, <em>one thank you.</em></h2><p>A note of gratitude, a little winter play, and a challenge for the curious mind.</p></div>
+        <div class="gift-grid">
+          <button class="gift-card" type="button" data-go="gift-one"><span class="gift-number">01 / A MOMENT OF GRATITUDE</span><span class="gift-illustration sage" aria-hidden="true">🎁</span><span class="gift-title">A note & a little snowfall</span><span class="gift-description">A heartfelt letter, followed by a small winter game.</span><span class="gift-link">OPEN GIFT BOX 1 <span>↗</span></span></button>
+          <button class="gift-card" type="button" data-go="gift-two"><span class="gift-number">02 / FOR THE CURIOUS MIND</span><span class="gift-illustration rose" aria-hidden="true">🎁</span><span class="gift-title">A little C challenge</span><span class="gift-description">Ten thoughtful questions and a festive farewell.</span><span class="gift-link">OPEN GIFT BOX 2 <span>↗</span></span></button>
+        </div>
+        <p class="page-foot">A SMALL TRIBUTE, WITH A LOT OF RESPECT <span>✦</span></p>
+      </div>
+    </section>
+
+    <section class="screen" id="gift-one" aria-labelledby="gift-one-title" hidden>
+      <div class="page-shell content-shell">
+        <div class="page-top"><span class="brand">GIFT BOX 01 <span>✦</span> GRATITUDE</span><button class="text-button" type="button" data-go="gifts">← All gifts</button></div>
+        <article class="letter card">
+          <p class="overline">A LETTER FOR YOU</p>
+          <h2 id="gift-one-title">A few words, <em>from the heart.</em></h2>
+          <div class="letter-rule"></div>
+          <p class="letter-greeting">Dear Parul Ma'am,</p>
+          <p>As this year draws to a close, thank you for all the care and dedication you bring to teaching. You remind us that learning to solve a problem is as much about patience and persistence as it is about finding the right answer.</p>
+          <p>May this Christmas bring you and your family peaceful days, good health, and the comfort of being together. Wishing you a bright 2027 filled with new joys, fulfilling moments, and all the kindness you share with others.</p>
+          <p>Thank you for guiding us, encouraging us, and helping us see possibilities where we once saw only problems.</p>
+          <p class="letter-signoff">With respect and warm wishes,<br><strong>a homo sapiens</strong></p>
+        </article>
+        <div class="game-card card">
+          <div class="game-heading"><div><p class="overline">A LITTLE WINTER PLAY</p><h2>Catch the <em>snowflakes.</em></h2><p>Move the basket to catch as many snowflakes as you can in 25 seconds.</p></div><div class="game-stats"><div><span>SCORE</span><strong id="game-score">0</strong></div><div><span>TIME</span><strong id="game-time">25</strong><small> sec</small></div></div></div>
+          <canvas id="game-canvas" aria-label="Snowflake catching game. Move your pointer or finger across the game area to move the basket. Use the left and right arrow keys when the game is focused." tabindex="0"></canvas>
+          <div class="game-actions"><button class="button primary" id="game-start" type="button">Start game <span aria-hidden="true">→</span></button><p id="game-message" role="status">A little snowfall awaits.</p></div>
+        </div>
+        <div class="bottom-nav"><button class="text-button" type="button" data-go="gifts">← Back to gifts</button><button class="button secondary" type="button" data-go="gift-two">Explore gift box 2 →</button></div>
+      </div>
+    </section>
+
+    <section class="screen" id="gift-two" aria-labelledby="gift-two-title" hidden>
+      <div class="page-shell content-shell">
+        <div class="page-top"><span class="brand">GIFT BOX 02 <span>✦</span> CURIOSITY</span><button class="text-button" type="button" data-go="gifts">← All gifts</button></div>
+        <div class="quiz-intro"><p class="overline">A CHALLENGE FOR THE CURIOUS</p><h2 id="gift-two-title">A little deeper <em>into C.</em></h2><p>Ten systems-level questions, with appreciation for the language and the person who teaches it. Unless stated otherwise, assume a conforming ISO C implementation.</p><span class="quiz-badge">10 QUESTIONS <span>✦</span> TAKE YOUR TIME</span></div>
+        <form id="quiz-form" novalidate><div id="quiz-questions"></div><div class="quiz-actions"><button class="button primary" type="submit">Check score <span aria-hidden="true">↗</span></button><button class="button secondary" type="reset">Reset</button><p id="quiz-result" role="status" aria-live="polite"></p></div></form>
+        <div class="farewell card centered"><div class="card-symbol" aria-hidden="true">✧</div><p class="overline">UNTIL NEXT TIME</p><h2>Thank you for <em>everything.</em></h2><p>Wishing you and your family a beautiful Christmas and a bright new year.</p><p class="farewell-signature">With respect, a homo sapiens</p><button class="button primary" id="goodbye" type="button">Goodbye for now <span aria-hidden="true">↗</span></button></div>
+        <div class="bottom-nav"><button class="text-button" type="button" data-go="gifts">← Back to gifts</button></div>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
